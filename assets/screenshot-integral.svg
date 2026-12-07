@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="610" viewBox="0 0 1200 610" role="img" aria-labelledby="title">
+ <title id="title">ARA 314 calculando a integral de seno</title>
+ <rect width="1200" height="610" rx="24" fill="#0b1020"/><path d="M24 0h1152a24 24 0 0 1 24 24v48H0V24A24 24 0 0 1 24 0" fill="#1a2140"/>
+ <circle cx="35" cy="36" r="8" fill="#ff6b78"/><circle cx="64" cy="36" r="8" fill="#ffca5c"/><circle cx="93" cy="36" r="8" fill="#4bd6a5"/>
+ <text x="600" y="43" text-anchor="middle" fill="#aeb9dd" font-family="Arial,sans-serif" font-size="17">ara314 · terminal</text>
+ <g font-family="DejaVu Sans Mono,Consolas,monospace" font-size="20">
+  <text x="48" y="117" fill="#51dfbb">$</text><text x="76" y="117" fill="#f0f3ff">go run . integrate --expr "sin(x)" --a 0 --b pi --method compare</text>
+  <text x="48" y="168" fill="#b7a2ff">╭────────────────────────────────────────────────╮</text>
+  <text x="48" y="200" fill="#b7a2ff">│</text><text x="82" y="200" fill="#f0f3ff">ARA 314 · LABORATÓRIO DE ÁREAS E INTEGRAIS</text><text x="626" y="200" fill="#b7a2ff">│</text>
+  <text x="48" y="232" fill="#b7a2ff">╰────────────────────────────────────────────────╯</text>
+  <text x="62" y="277" fill="#aeb9dd">Função     </text><text x="193" y="277" fill="#f0f3ff">f(x) = sin(x)</text>
+  <text x="62" y="308" fill="#aeb9dd">Intervalo  </text><text x="193" y="308" fill="#f0f3ff">[0, 3.1415927]</text>
+  <text x="62" y="339" fill="#aeb9dd">Medida     </text><text x="193" y="339" fill="#f0f3ff">integral assinada</text>
+  <text x="62" y="388" fill="#66d9bd">MÉTODOS NUMÉRICOS</text>
+  <text x="62" y="425" fill="#8795bc">método     │ integral         │ erro estimado  │ subintervalos</text>
+  <text x="62" y="462" fill="#dce4ff">simpson    │  2.0000000000e+00 │ 1.8e-13         │ 2000</text>
+  <text x="62" y="499" fill="#dce4ff">trapezoid  │  1.9999995888e+00 │ 4.1e-07         │ 2000</text>
+  <text x="62" y="551" fill="#51dfbb">Estimativa refinada com o dobro de subintervalos.</text>
+ </g>
+</svg>

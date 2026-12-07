@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="310" viewBox="0 0 1120 310" role="img" aria-labelledby="title desc">
+ <title id="title">ARA 314 Integralux</title><desc id="desc">Curva matemática com área destacada em um gráfico e a marca ARA 314.</desc>
+ <defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10162c"/><stop offset="1" stop-color="#211b4f"/></linearGradient>
+  <linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#33d7b3" stop-opacity=".64"/><stop offset="1" stop-color="#33d7b3" stop-opacity=".04"/></linearGradient>
+  <linearGradient id="curve" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#43e0bd"/><stop offset="1" stop-color="#aa8cff"/></linearGradient>
+ </defs>
+ <rect width="1120" height="310" rx="32" fill="url(#bg)"/>
+ <g stroke="#a5add2" stroke-opacity=".14" stroke-width="1"><path d="M38 56H390M38 96H390M38 136H390M38 176H390M38 216H390M38 256H390M78 36V276M118 36V276M158 36V276M198 36V276M238 36V276M278 36V276M318 36V276M358 36V276"/></g>
+ <path d="M62 230C130 230 150 222 188 187S245 79 310 68S356 82 372 94V256H62Z" fill="url(#area)"/>
+ <path d="M62 230C130 230 150 222 188 187S245 79 310 68S356 82 372 94" fill="none" stroke="url(#curve)" stroke-width="8" stroke-linecap="round"/>
+ <path d="M62 256H372M62 256V48" stroke="#e5e8fa" stroke-opacity=".56" stroke-width="2"/>
+ <circle cx="188" cy="187" r="7" fill="#fff"/><circle cx="310" cy="68" r="7" fill="#fff"/>
+ <path d="M425 54V256" stroke="#43d8b6" stroke-width="5" stroke-linecap="round"/>
+ <text x="472" y="145" fill="#f4f6ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="82" font-weight="800" letter-spacing="4">ARA <tspan fill="#aa8cff">314</tspan></text>
+ <text x="480" y="205" fill="#b8c0df" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="28" letter-spacing="7">INTEGRALUX · ÁREA EM FOCO</text>
+ <text x="480" y="247" fill="#66d9bd" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="19" letter-spacing="3">SIMPSON · TRAPÉZIOS · GO</text>
+</svg>
